@@ -1,0 +1,22 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization/app
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization/core
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization/io
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization/net
+    - -IC:/Users/MSI-NB/Desktop/Intelligent tools for medical image visualization/ai
+    - -ID:/ANACONDA/Library/include/qt
+    - -ID:/ANACONDA/Library/include/qt/QtCore
+    - -ID:/ANACONDA/Library/include/qt/QtGui
+    - -ID:/ANACONDA/Library/include/qt/QtWidgets
+    - -ID:/ANACONDA/Library/include/qt/QtConcurrent
+    - -DMEDVIZ_VERSION="0.1.0"
+    - -fms-extensions
+    - -Wno-unknown-pragmas
+  CompilationDatabase: build
+
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None

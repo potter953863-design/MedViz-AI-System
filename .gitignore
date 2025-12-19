@@ -1,0 +1,32 @@
+# C++ 编译生成文件
+build/
+out/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# Python 生成文件
+__pycache__/
+*.pyc
+venv/
+.env
+
+# 依赖库 (vcpkg 太大，不能传)
+vcpkg/
+vcpkg_installed/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.user
+
+# 临时文件
+*.log
+*.tmp
+
+# 如果你的 assets 里有很大的 DICOM 数据集，建议也忽略
+# assets/
+# 只保留少量测试图片即可
